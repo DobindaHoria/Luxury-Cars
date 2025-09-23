@@ -1,0 +1,17 @@
+.custom-select {
+    .label {
+        font-weight: 600;
+        color: #1e2022;
+        font-size: 24px;
+    }
+
+    .small-text {
+        color: #77838f;
+        font-weight: 400;
+        font-size: 13px
+    }
+
+    .select-input {
+        height: 50px
+    }
+}

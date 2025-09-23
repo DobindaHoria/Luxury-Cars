@@ -5,7 +5,7 @@ export const theme = createTheme({
         primary: {
             main: "#000000",
             light: "#fff",
-            dark: "#174ea6",
+            dark: "#676767ff",
             contrastText: "#fff",
         },
         secondary: {
@@ -16,12 +16,12 @@ export const theme = createTheme({
         },
     },
     typography: {
+        fontFamily: "'Montserrat', Arial, sans-serif",
         allVariants: {
             color: "#FFFFFF",
         },
         h1: { color: "#111111" },
         h6: { fontWeight: 700 },
         body1: { color: "#444444" },
-        fontFamily: "Geist, Arial, sans-serif",
     },
 });

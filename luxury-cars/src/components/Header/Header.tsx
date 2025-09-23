@@ -25,7 +25,7 @@ export default function Header() {
             <AppBar position="static" color="primary">
                 <Toolbar>
                     <Typography variant="h6" component="div" sx={{ flexGrow: 1 }}>
-                        Luxury Cars
+                        Horia's Dealer
                     </Typography>
 
                     <Box sx={{ display: { xs: "none", md: "flex" }, gap: 2 }}>
