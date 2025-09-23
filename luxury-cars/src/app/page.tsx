@@ -3,6 +3,7 @@ import styles from "./page.module.css";
 import { Card, CardMedia, CardContent, Typography, Button, Grid, Box } from "@mui/material";
 import { cars } from "../mocks/cars";
 import FilterModal from "../components/FilterModel/FilterModel"
+import CarCard from "../components/CarCard/CarCard"
 
 export default function Home() {
   return (
@@ -27,42 +28,21 @@ export default function Home() {
 
 
         <h2 className={styles.subtitle}>Recently added <b>vehicles</b></h2>
-        <Grid container spacing={{ xs: 2, md: 3 }} columns={{ xs: 2, sm: 12, md: 12 }}>
+        <Grid
+          container
+          spacing={{ xs: 2, md: 3 }}
+          columns={{ xs: 2, sm: 12, md: 12 }}
+          sx={{ px: { xs: 0, sm: 3, md: 12 }, gap: 2 }}
+        >
           {cars.map((car, index) => (
-            <Grid key={index} size={{ xs: 2, sm: 4, md: 4 }}>
-              <Card
-                key={index}
-              >
-                <CardMedia
-                  component="img"
-                  image={
-                    car.pictures.length > 0
-                      ? car.pictures[0]
-                      : "https://tractionlife.com/wp-content/uploads/2015/08/2016-porsche-cayenne-gts-review-13.jpg"
-                  }
-                  alt={car.pictures.length > 0 ? `${car.brand} ${car.model}` : "placeholder"}
-                />
-
-                <CardContent>
-                  <Typography variant="h6" gutterBottom>
-                    {car.brand} {car.model}
-                  </Typography>
-
-                  <Typography variant="body2" color="text.secondary">
-                    <strong>An:</strong> {car.an} <br />
-                    <strong>Rulaj:</strong> {car.rulaj} <br />
-                    <strong>Cilindree:</strong> {car.cilindree}
-                  </Typography>
-
-                  <Typography variant="subtitle1" sx={{ mt: 1, fontWeight: "bold" }}>
-                    Pret Net: {car.price} Euro
-                  </Typography>
-
-                  <Button variant="outlined" fullWidth sx={{ mt: 1 }}>
-                    Detalii Masina
-                  </Button>
-                </CardContent>
-              </Card>
+            <Grid
+              container
+              key={index}
+              spacing={2}
+              size={{ xs: 2, sm: 6, md: 4 }}
+              
+            >
+              <CarCard carData={car} key={index} />
             </Grid>
           ))}
         </Grid>
