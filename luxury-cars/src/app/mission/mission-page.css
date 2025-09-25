@@ -1,0 +1,14 @@
+.mission-page {
+    .title {
+        font-size: 41px;
+        font-weight: 300;
+        .bold {
+            font-weight: 600;
+        }
+    }
+    .paragraph {
+        margin-top: 10px;
+        font-size: 17px;
+        color: #77838f;
+    }
+}

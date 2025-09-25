@@ -40,7 +40,7 @@ export default function Footer() {
             </Grid>
 
             <Grid size={4} sx={{ px: { xs: 3, sm: 3 } }}>
-                <Typography className="title">SC CATOANTUD SRL</Typography>
+                <Typography className="title">LOREM SRL</Typography>
                 <Typography className="item">
                     Trade Register Number: Lorem Trade register
                 </Typography>
