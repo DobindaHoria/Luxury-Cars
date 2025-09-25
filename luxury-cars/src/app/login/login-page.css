@@ -1,0 +1,17 @@
+.login-page {
+    .login-panel-title {
+        font-size: 29px;
+    }
+    .authenticate-btn {
+        margin-top: 20px;
+        text-align: right;
+        height: 50px;
+    }
+    .icon-promo-card {
+        font-size: 50px
+    }
+    .title-promo-card {
+        font-weight: 500;
+        font-size:22px;
+    }
+}

@@ -3,6 +3,7 @@ import styles from "./page.module.css";
 import { Card, CardMedia, CardContent, Typography, Button, Grid, Box } from "@mui/material";
 import { cars } from "../mocks/cars";
 import FilterModal from "../components/FilterModel/FilterModel"
+import Footer from "../components/Footer/Footer"
 import CarCard from "../components/CarCard/CarCard"
 
 export default function Home() {
@@ -26,13 +27,13 @@ export default function Home() {
           <FilterModal />
         </Box>
 
-
         <h2 className={styles.subtitle}>Recently added <b>vehicles</b></h2>
         <Grid
           container
           spacing={{ xs: 2, md: 3 }}
           columns={{ xs: 2, sm: 12, md: 12 }}
-          sx={{ px: { xs: 0, sm: 3, md: 12 }, gap: 2 }}
+          justifyContent="center"
+          sx={{ px: { xs: 0, sm: 3, md: 6, lg: 30 }, gap: 3 }}
         >
           {cars.map((car, index) => (
             <Grid
@@ -40,16 +41,17 @@ export default function Home() {
               key={index}
               spacing={2}
               size={{ xs: 2, sm: 6, md: 4 }}
-              
+
             >
               <CarCard carData={car} key={index} />
             </Grid>
           ))}
         </Grid>
 
+        <Footer />
       </main>
 
-      <footer className={styles.footer}>
+      {/* <footer className={styles.footer}>
         <a
           href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
           target="_blank"
@@ -74,7 +76,7 @@ export default function Home() {
           <Image aria-hidden src="/globe.svg" alt="Globe icon" width={16} height={16} />
           Go to nextjs.org →
         </a>
-      </footer>
+      </footer> */}
     </div>
   );
 }

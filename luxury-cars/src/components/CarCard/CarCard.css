@@ -1,0 +1,28 @@
+.car-card {
+    max-width: 440px;
+    text-align: center;
+
+    .card-title {
+        font-size: 20px;
+        font-weight: 500;
+        text-align: left;
+        margin-bottom: 20px;
+    }
+
+    .card-break-line {
+        height: 0.5px;
+        border: none;
+        background-color: #3333334d;
+        margin: 16px 0;
+    }
+
+    .card-price {
+        color: black;
+        font-weight: 600;
+        text-align: left;
+    }
+
+    .card-btn {
+        max-width: 200px !important;
+    }
+}

@@ -15,7 +15,9 @@ export default function Header() {
     };
 
     const links = [
-        { href: "/", label: "Cars" },
+        { href: "/", label: "Home" },
+        { href: "/cars", label: "Cars" },
+        { href: "/mission", label: "Our Mission" },
         { href: "/contact", label: "Contact" },
         { href: "/login", label: "Login" },
     ];

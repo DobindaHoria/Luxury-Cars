@@ -1,6 +1,9 @@
 "use client"
 import React, { useState } from "react";
 import { Card, CardMedia, CardContent, Typography, Button, Box } from "@mui/material";
+import CalendarMonthIcon from '@mui/icons-material/CalendarMonth';
+import SpeedIcon from '@mui/icons-material/Speed';
+import BackpackIcon from '@mui/icons-material/Backpack';
 import "./CarCard.css";
 
 type Car = {
@@ -9,9 +12,9 @@ type Car = {
     model: string;
     price: string;
     pictures: string[];
-    an: number;
-    rulaj: string;
-    cilindree: string;
+    year: number;
+    mileage: string;
+    engine_power: string;
     normaEuro: string;
     tractiune: string;
     transmisie: string;
@@ -34,7 +37,7 @@ export default function CarCard({
     return (
         <>
             {carData ? (
-                <Card>
+                <Card className="car-card">
                     <CardMedia
                         component="img"
                         image="https://tractionlife.com/wp-content/uploads/2015/08/2016-porsche-cayenne-gts-review-13.jpg"
@@ -42,22 +45,42 @@ export default function CarCard({
                     />
 
                     <CardContent>
-                        <Typography variant="h6" gutterBottom>
+
+                        <Typography className="card-title">
                             {carData.brand} {carData.model}
                         </Typography>
 
-                        <Typography variant="body2" color="text.secondary">
-                            <strong>An:</strong> {carData.an} <br />
-                            <strong>Rulaj:</strong> {carData.rulaj} <br />
-                            <strong>Cilindree:</strong> {carData.cilindree}
-                        </Typography>
 
-                        <Typography variant="subtitle1" sx={{ mt: 1, fontWeight: "bold" }}>
+                        <Box display="flex" alignItems="center" justifyContent="space-between">
+                            <Box display="flex" alignItems="center" gap={1}>
+                                <CalendarMonthIcon fontSize="small" />
+                                <label>Year:</label>
+                            </Box>
+                            <span>{carData.year}</span>
+                        </Box>
+                        <Box display="flex" alignItems="center" justifyContent="space-between">
+                            <Box display="flex" alignItems="center" gap={1}>
+                                <SpeedIcon fontSize="small" />
+                                <label>Mileage:</label>
+                            </Box>
+                            <span>{carData.mileage}</span>
+                        </Box>
+                        <Box display="flex" alignItems="center" justifyContent="space-between">
+                            <Box display="flex" alignItems="center" gap={1}>
+                                <BackpackIcon fontSize="small" />
+                                <label>Engine:</label>
+                            </Box>
+                            <span>{carData.year}</span>
+                        </Box>
+
+                        <hr className="card-break-line" />
+
+                        <Typography className="card-price">
                             Pret Net: {carData.price} Euro
                         </Typography>
 
-                        <Button variant="outlined" fullWidth sx={{ mt: 1 }}>
-                            Detalii Masina
+                        <Button variant="contained" fullWidth sx={{ mt: 1 }} className="card-btn">
+                            Car Detail
                         </Button>
                     </CardContent>
                 </Card>
